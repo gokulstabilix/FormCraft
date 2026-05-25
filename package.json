@@ -1,0 +1,61 @@
+{
+  "name": "formcraft",
+  "version": "1.0.0",
+  "description": "Craft forms that just work.",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "lint": "tsc --noEmit",
+    "clean": "rimraf dist"
+  },
+  "peerDependencies": {
+    "react": ">=17",
+    "react-dom": ">=17",
+    "@mui/material": ">=5",
+    "@mui/lab": ">=5",
+    "@mui/x-date-pickers": ">=6",
+    "@emotion/react": ">=11",
+    "@emotion/styled": ">=11"
+  },
+  "peerDependenciesMeta": {
+    "zod": { "optional": true },
+    "yup": { "optional": true },
+    "joi": { "optional": true }
+  },
+  "devDependencies": {
+    "@emotion/react": "^11.11.0",
+    "@emotion/styled": "^11.11.0",
+    "@mui/lab": "^5.0.0-alpha.170",
+    "@mui/material": "^5.15.0",
+    "@mui/x-date-pickers": "^6.18.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0",
+    "zod": "^3.22.0",
+    "rimraf": "^5.0.0"
+  },
+  "keywords": [
+    "react",
+    "form",
+    "forms",
+    "validation",
+    "zod",
+    "mui",
+    "material-ui",
+    "formcraft",
+    "typescript"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "author": ""
+}
